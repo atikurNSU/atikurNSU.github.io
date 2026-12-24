@@ -52,11 +52,11 @@ $('years').innerHTML = Object.entries({
 }).reverse().map(([y, l]) => `<section><h4>${y}</h4><ul>${l.map(([t, d, k]) => `<li><time>${d}</time><b>${t}</b><span>${k}</span></li>`).join('')}</ul></section>`).join('');
 
 const repo = { uber: 'uber-clone', rental: 'rental-marketplace', safety: 'women-safety-app', students: 'student-management', restaurant: 'restaurant-management', travel: 'travel-app', air: 'air-ticket-management', advising: 'university-advising', mind: 'mental-health-app', cv: 'cv-review-system' };
-const demo = ([id, t, d, s]) => `<article><img src="img/demo-${id}.webp" width="880" height="440" loading="lazy" alt="${t} demo screen"><div><h3>${t}</h3><p>${d}</p>${s ? `<p class="stack">Original project: ${s}</p>` : ''}<button class="btn dark" data-demo="${id}" data-t="${t}" aria-label="Open the ${t} demo">Open demo</button><a class="src" href="https://github.com/atikurNSU/${repo[id]}" target="_blank" rel="noopener" aria-label="${t} code on GitHub">Code on GitHub</a></div></article>`;
+const demo = ([id, t, d, s]) => `<article><img src="img/demo-${id}.webp" width="880" height="440" loading="lazy" alt="${t} demo screen"><div><h3>${t}</h3><p>${d}</p>${s ? `<p class="stack">${s}</p>` : ''}<button class="btn dark" data-demo="${id}" data-t="${t}" aria-label="Open the ${t} demo">Open demo</button><a class="src" href="https://github.com/atikurNSU/${repo[id]}" target="_blank" rel="noopener" aria-label="${t} code on GitHub">Code on GitHub</a></div></article>`;
 $('cards').innerHTML = [
-  ['uber', 'Uber Clone', 'Sign in, set a pick-up and drop-off, compare fares and follow the driver on a simulated map.', 'Java, MySQL, Google Maps API'],
-  ['rental', 'Rental Marketplace', 'Rent or lend clothes and everyday items, with search, date clashes, booking requests and listings.', 'Java, MySQL'],
-  ['safety', 'Women Safety App', 'Hold for SOS, share location, set a check-in timer or trigger a fake call. The demo sends no real alert.', 'Android Studio, Firebase']
+  ['uber', 'Uber Clone', 'Sign in, set a pick-up and drop-off, compare fares and follow the driver on a simulated map.', 'JavaScript, Node.js, SQLite'],
+  ['rental', 'Rental Marketplace', 'Rent or lend clothes and everyday items, with search, date clashes, booking requests and listings.', 'JavaScript, Node.js, SQLite'],
+  ['safety', 'Women Safety App', 'Hold for SOS, share a simulated location, set a check-in timer or trigger a fake call. The demo sends no real alert.', 'JavaScript, Node.js, SQLite']
 ].map(demo).join('');
 $('course').innerHTML = [
   ['students', 'Student Management', 'Keep student records, enter marks and attendance, and see GPAs update at once.'],
