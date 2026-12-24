@@ -1,0 +1,6 @@
+/* the portfolio's look, loaded after each demo's own styles */
+:root{--f:Jost,"Century Gothic",Arial,sans-serif;--d:Allura,"Snell Roundhand",cursive;--b:Courgette,"Segoe Print",cursive;--bg:#f1e9d8;--card:#fffaf0;--ink:#1a150d;--dim:#6b5d42;--a:#7d5a1c;--on:#fffaf0;--line:#ddcfae;--soft:#efe3c6;--r:6px}
+body{font-size:17px}h1,.sky h1,.bar strong{font:400 clamp(42px,4.6vw,56px)/1.05 var(--d);letter-spacing:0}.bar strong{font-size:34px;padding:4px 0}h2,h3,.item b,.place b{font-family:var(--b);font-weight:400;letter-spacing:0}h2{font-size:22px}
+.bar{background:#1a150d;color:#f3ead6;border-bottom:2px solid #c9a45c}.bar strong{color:#e2c179}.bar nav button{color:#cdbf9f}.bar nav [aria-current]{color:#fffaf0;border-color:#e2c179}
+.pt>:last-child{white-space:nowrap}.warn a,.card a{color:inherit}
+.foot{color:var(--dim);border-color:var(--line)}

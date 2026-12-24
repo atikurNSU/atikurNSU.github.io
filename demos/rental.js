@@ -1,0 +1,56 @@
+/* The app from the project, with its colours changed to match this site. */
+const art = {
+  panjabi: ['#ffd9a0', '<path d="M150 40q50 24 100 0l54 40-24 62-28-14v130H148V128l-28 14-24-62z" fill="#0d6b5e"/><path d="M200 52v92M180 50q20 22 40 0" stroke="#ffc45c" stroke-width="6" fill="none"/><path d="M148 238h104v20H148z" fill="#ffc45c"/>'],
+  saree: ['#f9c9d6', '<path d="M132 30h136v240H132z" fill="#b3123f"/><path d="M132 30h34v240h-34zM132 236h136v34H132z" fill="#ffc45c"/><path d="M190 60h60v40h-60zM190 130h60v40h-60z" fill="#d8406a"/><path d="M144 44h10v212h-10z" fill="#b3123f"/>'],
+  suit: ['#cfe0f2', '<path d="M146 40l54 24 54-24 50 40-14 178H110L96 80z" fill="#1d2b4a"/><path d="M174 46l26 82 26-82-26 12z" fill="#fff"/><path d="M200 66l-9 12 9 62 9-62z" fill="#1a150d"/><path d="M146 40l54 118-34-20-34-56zM254 40l-54 118 34-20 34-56z" fill="#2c3f68"/>'],
+  camera: ['#d9d3f4', '<rect x="84" y="92" width="232" height="150" rx="18" fill="#2a1430"/><path d="M150 92l16-32h68l16 32z" fill="#2a1430"/><circle cx="200" cy="168" r="58" fill="#6c5a72"/><circle cx="200" cy="168" r="42" fill="#14263f"/><circle cx="186" cy="152" r="13" fill="#9fd0ff"/><rect x="270" y="108" width="28" height="16" rx="4" fill="#ffc45c"/>'],
+  tent: ['#cdebc8', '<path d="M200 56l138 190H62z" fill="#e2662c"/><path d="M200 56l138 190H200z" fill="#b84717"/><path d="M200 110l52 136H148z" fill="#3c1d10"/><path d="M40 246h320v16H40z" fill="#5f9a56"/>'],
+  bike: ['#bfe6ee', '<g fill="none" stroke="#2a1430" stroke-width="10"><circle cx="118" cy="200" r="50"/><circle cx="284" cy="200" r="50"/></g><path d="M118 200l50-88h84l32 88M168 112l36 88h-86M204 200l48-88M252 112l-8-32h32M150 92h38" fill="none" stroke="#d92e5b" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>'],
+  projector: ['#ffe1b0', '<path d="M40 60l120 74v60L40 250z" fill="#fff6da"/><rect x="150" y="104" width="190" height="112" rx="14" fill="#44546d"/><circle cx="196" cy="160" r="34" fill="#1d2738"/><circle cx="196" cy="160" r="20" fill="#ffe28a"/><path d="M262 134h54M262 154h54M262 174h54" stroke="#8fa2bd" stroke-width="7"/><path d="M174 216h24v18h-24zM296 216h24v18h-24z" fill="#1d2738"/>'],
+  guitar: ['#f3d2b8', '<g transform="rotate(38 200 150)"><path d="M160 150q-8-44 40-44t40 44q-4 18 10 38 14 66-50 66t-50-66q14-20 10-38z" fill="#b5651d"/><circle cx="200" cy="186" r="19" fill="#3c1d10"/><path d="M192 0h16v186h-16z" fill="#3c1d10"/><path d="M186-24h28v34h-28z" fill="#2a1430"/><path d="M176 226h48v9h-48z" fill="#3c1d10"/></g>'],
+  box: ['#e4dccb', '<path d="M200 60l110 50v110l-110 50-110-50V110z" fill="#c4914f"/><path d="M200 60l110 50-110 50-110-50z" fill="#e0b374"/><path d="M200 160v110l110-50V110z" fill="#a87637"/>']
+};
+const pic = a => `<svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="${(art[a] || art.box)[0]}"/>${(art[a] || art.box)[1]}</svg>`;
+const item = id => S.items.find(i => i.id == id), CAT = ['Clothing', 'Electronics', 'Outdoor', 'Music'];
+const clash = (id, a, b) => S.book.find(k => k.item == id && !['Cancelled', 'Returned', 'Declined'].includes(k.state) && a <= k.to && b >= k.from);
+const browse = () => {
+  const q = (ui.q || '').toLowerCase(), l = S.items.filter(i => (!ui.cat || i.cat == ui.cat) && (i.name + i.area).toLowerCase().includes(q)).sort((a, b) => ui.sort == 'Lowest price' ? a.day - b.day : ui.sort == 'Highest rated' ? b.rate - a.rate : 0);
+  return `<h1>Borrow it for the day. Lend what you own.</h1><div class="row e"><label>Search<input id="q" data-i="q" type="search" placeholder="Saree, camera, Dhanmondi" value="${esc(ui.q || '')}"></label><label style="flex:0 1 200px">Sort<select id="so" data-i="sort">${opts(['Newest', 'Lowest price', 'Highest rated'], ui.sort)}</select></label></div>
+  <div class="chips">${['', ...CAT].map(c => `<button data-a="cat" data-v="${c}" aria-pressed="${(ui.cat || '') == c}">${c || 'All'}</button>`).join('')}</div>
+  <div class="g3">${l.map(i => `<button class="item" data-a="open" data-v="${i.id}">${pic(i.art)}<span><b>${esc(i.name)}</b><span class="dim">${esc(i.area)}, ${i.rate ? i.rate.toFixed(1) + ' &#9733;' : 'new'}</span><br><span class="big">${tk(i.day)}</span> a day</span></button>`).join('')}</div>${l.length ? '' : '<p class="card none">Nothing matches. Try another word or category.</p>'}`;
+};
+const badDates = i => !ui.a || !ui.b ? 'Choose both dates.' : ui.a < iso() ? 'The start date has passed.' : days(ui.a, ui.b) < 0 ? 'The return date is before the start date.' : clash(i.id, ui.a, ui.b) ? 'Already booked on some of these days. Pick other dates.' : '';
+const quote = () => {
+  const i = item(ui.open), bad = badDates(i), n = days(ui.a, ui.b) + 1;
+  return `${bad ? `<p class="pill d" style="white-space:normal" role="alert">${bad}</p>` : `<p class="tot"><span>${tk(i.day)} × ${n} day${n > 1 ? 's' : ''}</span><b>${tk(i.day * n)}</b></p><p class="tot"><span>Refundable deposit</span><b>${tk(i.dep)}</b></p><p class="tot"><span>Pay at pick-up</span><b class="big">${tk(i.day * n + i.dep)}</b></p>`}
+  <button class="b" data-a="book" ${bad || i.owner == 'You' ? 'disabled' : ''}>${i.owner == 'You' ? 'This is your listing' : 'Request to rent'}</button>`;
+};
+/* only the quote is redrawn, so a date can be typed without losing the cursor */
+document.addEventListener('input', e => { const k = e.target.dataset.when; if (!k) return; ui[k] = e.target.value; $('#db').min = ui.a; $('#quote').innerHTML = quote(); });
+const detail = () => {
+  const i = item(ui.open), next = S.book.filter(k => k.item == i.id && clash(i.id, k.from, k.to) && k.to >= iso() && ['Confirmed', 'Requested'].includes(k.state));
+  return `<div><button class="b o s" data-a="back">Back to all items</button></div><div class="g2"><div class="pic">${pic(i.art)}</div><div class="card stack"><h1>${esc(i.name)}</h1><p>${esc(i.text)}</p><p class="dim">Owner ${esc(i.owner)}, ${esc(i.area)}</p>${next.length ? `<p class="sm"><b>Booked:</b> ${next.map(k => `${nice(k.from)} to ${nice(k.to)}`).join('; ')}</p>` : ''}
+  <div class="row"><label>From<input type="date" id="da" data-when="a" min="${iso()}" value="${ui.a}"></label><label>Return<input type="date" id="db" data-when="b" min="${ui.a}" value="${ui.b}"></label></div>
+  <div class="stack" id="quote">${quote()}</div></div></div>`;
+};
+acts.cat = v => { ui.cat = v; draw(); }; acts.open = v => { ui.open = v; ui.a = iso(1); ui.b = iso(2); go('shop'); }; acts.back = () => { ui.open = ''; draw(); };
+acts.book = () => { const i = item(ui.open), n = days(ui.a, ui.b) + 1; if (badDates(i)) return; S.book.unshift({ id: uid(), item: i.id, who: 'You', from: ui.a, to: ui.b, cost: i.day * n, state: 'Confirmed' }); ui.open = ''; save(); go('mine'); toast('Booked. The owner has your dates.'); };
+acts.set = v => { const [id, s] = v.split('|'); S.book.find(k => k.id == id).state = s; done(s == 'Confirmed' ? 'Request approved' : 'Marked as ' + s.toLowerCase()); };
+acts.add = f => { S.items.unshift({ id: uid(), name: f.name.trim(), cat: f.cat, area: f.area.trim(), day: +f.day, dep: +f.dep || 0, text: f.text.trim(), owner: 'You', art: 'box', rate: 0 }); done('Your item is listed'); };
+acts.del = v => { if (S.book.some(k => k.item == v && ['Requested', 'Confirmed'].includes(k.state))) return toast('This item has an open booking'); S.items = S.items.filter(i => i.id != v); done('Listing removed'); };
+const pill = s => `<span class="pill ${{ Confirmed: 'g', Requested: 'w', Cancelled: 'd', Declined: 'd' }[s] || ''}">${s}</span>`;
+const acting = (k, l) => l.map(([t, s, c = 'o']) => `<button class="b s ${c}" data-a="set" data-v="${k.id}|${s}">${t}</button>`).join('');
+const rows = (l, fn, empty) => l.length ? l.map(k => `<div class="card row x"><div><h3>${esc(item(k.item)?.name || 'Removed item')}</h3><p class="dim">${nice(k.from)} to ${nice(k.to)}, ${tk(k.cost)}${k.who == 'You' ? '' : ', ' + esc(k.who)}</p></div><div class="row">${pill(k.state)}${fn(k)}</div></div>`).join('') : `<p class="card none">${empty}</p>`;
+start({
+  key: 'rental', name: 'RentShare', note: 'No real payments.',
+  seed: () => ({
+    items: [['saree', 'Red Jamdani saree', 'Clothing', 'Dhanmondi', 600, 3000, 4.9, 'Farhana', 'Worn twice, dry-cleaned after every rental. Matching blouse piece included.'], ['camera', 'Mirrorless camera kit', 'Electronics', 'Banani', 1200, 10000, 4.8, 'Rezaul', 'Body, 18-45 mm lens, two batteries and a 64 GB card.'], ['panjabi', 'Embroidered panjabi', 'Clothing', 'Uttara', 350, 1500, 4.6, 'You', 'Size L. Good for a holud or Eid visit.'], ['tent', 'Four-person tent', 'Outdoor', 'Mirpur', 450, 2500, 4.7, 'Imran', 'Waterproof, goes up in ten minutes. Ground sheet included.'], ['suit', 'Navy formal suit', 'Clothing', 'Bashundhara', 700, 3500, 4.9, 'Tahsin', 'Size 40 regular, for presentations and interviews.'], ['projector', 'Full HD projector', 'Electronics', 'Farmgate', 800, 5000, 4.5, 'Mitu', 'HDMI cable and a folding screen come with it.'], ['bike', 'City bicycle', 'Outdoor', 'Bashundhara', 200, 2000, 4.4, 'Anik', 'Seven gears, with helmet and lock.'], ['guitar', 'Acoustic guitar', 'Music', 'Mohammadpur', 250, 2000, 4.8, 'Nadia', 'New strings, with a padded bag and capo.']].map(([a, name, cat, area, day, dep, rate, owner, text], i) => ({ id: 'i' + i, art: a, name, cat, area, day, dep, rate, owner, text })),
+    book: [{ id: 'k1', item: 'i4', who: 'You', from: iso(4), to: iso(5), cost: 1400, state: 'Confirmed' }, { id: 'k2', item: 'i2', who: 'Sakib', from: iso(6), to: iso(7), cost: 700, state: 'Requested' }, { id: 'k3', item: 'i1', who: 'Another renter', from: iso(2), to: iso(3), cost: 2400, state: 'Confirmed' }]
+  }),
+  tabs: {
+    shop: ['Browse', () => ui.open && item(ui.open) ? detail() : browse()],
+    mine: ['My rentals', () => `<h1>Items you're renting</h1>${rows(S.book.filter(k => k.who == 'You'), k => k.state == 'Confirmed' ? acting(k, [['Returned', 'Returned'], ['Cancel', 'Cancelled']]) : '', 'You have not rented anything yet.')}`],
+    lend: ['Lend', () => `<h1>Lend something</h1><div class="g2"><form class="card stack" data-a="add"><h2>New listing</h2><label>Item name<input id="ln" name="name" required maxlength="50"></label><div class="row"><label>Category<select id="lc" name="cat">${opts(CAT)}</select></label><label>Area<input id="la" name="area" required maxlength="30"></label></div><div class="row"><label>Price a day (৳)<input id="lp" name="day" type="number" min="10" required></label><label>Deposit (৳)<input id="ld" name="dep" type="number" min="0"></label></div><label>Description<textarea id="lt" name="text" rows="3" required maxlength="200"></textarea></label><button class="b">List item</button></form>
+    <div class="stack"><h2>Requests for your items</h2>${rows(S.book.filter(k => k.who != 'You' && item(k.item)?.owner == 'You'), k => k.state == 'Requested' ? acting(k, [['Approve', 'Confirmed', ''], ['Decline', 'Declined']]) : '', 'No requests yet.')}<h2>Your listings</h2>${S.items.filter(i => i.owner == 'You').map(i => `<div class="card row x"><div><h3>${esc(i.name)}</h3><p class="dim">${tk(i.day)} a day, ${esc(i.area)}</p></div><button class="b s o" data-a="del" data-v="${i.id}">Remove</button></div>`).join('') || '<p class="card none">Nothing listed yet.</p>'}</div></div>`]
+  }
+});
