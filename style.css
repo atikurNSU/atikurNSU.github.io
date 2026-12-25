@@ -55,7 +55,8 @@ nav a{text-decoration:none;padding:12px 9px;font-weight:600;font-size:16px}nav a
 .intro .glass{padding:18px 20px;background:rgba(20,15,8,.66)}
 
 /* work: the blue dome that rises over the hero */
-.work{position:relative;z-index:2;background:radial-gradient(120% 60vw at 50% 0,#3a2b14,#17120b 60%,#100d09);padding:clamp(80px,12vw,170px) 0 clamp(60px,8vw,110px);border-top:5px solid #e2c179;border-radius:50% 50% 0 0/calc(var(--r,1)*min(26vw,300px)) calc(var(--r,1)*min(26vw,300px)) 0 0;box-shadow:0 -10px 60px rgba(226,193,121,.45)}
+.work{position:relative;z-index:2;background:linear-gradient(#0d1424,#17120b 12%,#100d09);padding:clamp(60px,9vw,120px) 0 clamp(60px,8vw,110px)}
+.tour{position:relative;z-index:2;background:radial-gradient(110% 46vw at 50% 0,#1c3158,#0c1427 55%,#0d1424);padding:clamp(80px,12vw,170px) 0 clamp(60px,8vw,110px);border-top:5px solid #e2c179;border-radius:50% 50% 0 0/calc(var(--r,1)*min(26vw,300px)) calc(var(--r,1)*min(26vw,300px)) 0 0;box-shadow:0 -10px 60px rgba(226,193,121,.45)}
 .work>.wrap>h2{text-align:center}
 .uni,.cards article{color:var(--ink)}.uni{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center;background:#f8f2e5;padding:clamp(18px,3.6vw,52px)}
 .shots{position:relative;padding:0 6% 14% 0}
@@ -177,7 +178,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;ma
 
 @media(max-width:900px){
 .hero{position:relative;height:auto;max-height:none;min-height:0;padding:0 16px calc(70px + min(26vw,300px));display:flex;flex-direction:column;--w:100vw}
-.role{top:72px;font-size:min(3.55vw,24px)}.work{margin-top:calc(-1*min(26vw,300px))}.word{top:100px;font-size:14.6vw;transform:translateX(-50%) scaleY(2.1)}.corner{display:none}
+.role{top:72px;font-size:min(3.55vw,24px)}.tour{margin-top:calc(-1*min(26vw,300px))}.word{top:100px;font-size:14.6vw;transform:translateX(-50%) scaleY(2.1)}.corner{display:none}
 .me{position:relative;left:auto;transform:none;margin:calc(100px + 13vw) auto 0;height:auto;width:min(66vw,430px);animation:none}
 .intro,.facts,.does{position:relative;inset:auto;width:100%;max-width:620px;margin-inline:auto;animation:none}
 .intro{order:2;margin-top:-34vw;z-index:2}.name{font-size:clamp(33px,8.6vw,54px)}.intro .glass{background:rgba(20,15,8,.86)}

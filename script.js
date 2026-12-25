@@ -8,20 +8,25 @@ document.querySelector('.word').innerHTML = [...'Portfolio'].map((c, i) => `<spa
 if (!still) { const end = 16, t0 = performance.now(); const tick = t => { const k = Math.min(1, Math.max(0, (t - t0 - 900) / 1100)); $('cnt').textContent = Math.round(end * k); if (k < 1) requestAnimationFrame(tick); }; requestAnimationFrame(tick); }
 
 /* the dome over the hero flattens as it rises */
-const work = $('work');
+const work = $('tour');
 const dome = () => { const y = work.getBoundingClientRect().top / innerHeight; work.style.setProperty('--r', still ? .4 : Math.min(1, Math.max(0, y * 1.25)).toFixed(3)); };
 addEventListener('scroll', dome, { passive: true }); addEventListener('resize', dome); dome();
 
 /* project cards */
-const art = {
-  exam: `<rect width="640" height="320" fill="#d9c08a"/><rect x="60" y="26" width="520" height="294" rx="12" fill="#0b0a08"/><rect x="74" y="40" width="492" height="280" fill="#f5eedf"/><rect x="98" y="66" width="190" height="14" rx="4" fill="#211a10"/>${[0, 1, 2, 3].map(i => `<circle cx="108" cy="${120 + i * 44}" r="10" fill="${i == 1 ? '#8a6420' : '#fbf6ea'}" stroke="#8a6420" stroke-width="3"/><rect x="130" y="${114 + i * 44}" width="${[140, 116, 150, 98][i]}" height="11" rx="4" fill="#cbbb95"/>`).join('')}<rect x="336" y="64" width="206" height="180" fill="#211a10"/><path d="M362 244q6-62 77-62t77 62z" fill="#b98d42"/><circle cx="439" cy="140" r="38" fill="#d9a884"/><path d="M400 138q-2-46 39-46t39 46q-12-22-39-22t-39 22z" fill="#0b0a08"/><path d="M390 104V88h16M488 104V88h-16M390 176v16h16M488 176v16h-16" stroke="#e2c179" stroke-width="4" fill="none"/><rect class="scan" x="390" y="92" width="98" height="3" fill="#e2c179"/><rect x="336" y="258" width="206" height="34" rx="4" fill="#eadfc6"/><text x="439" y="281" text-anchor="middle" font-size="17" font-weight="700" fill="#211a10">Face detected</text>`
-};
+const art = {};
 art.rank = `<rect width="640" height="320" fill="#b98d42"/><rect x="70" y="30" width="500" height="50" rx="25" fill="#fbf6ea"/><circle cx="102" cy="53" r="10" fill="none" stroke="#211a10" stroke-width="4"/><path d="M110 61l9 9" stroke="#211a10" stroke-width="4" stroke-linecap="round"/><text x="134" y="62" font-size="20" fill="#1a150d">foods to lower blood sugar</text>${[[430, .96], [330, .81], [220, .54]].map(([w, v], i) => `<rect x="70" y="${100 + i * 70}" width="500" height="58" rx="6" fill="#211a10"/><rect x="90" y="${115 + i * 70}" width="${[240, 200, 260][i]}" height="10" rx="5" fill="#ecdcb8"/><rect x="90" y="${135 + i * 70}" width="${w * .8}" height="8" rx="4" fill="#e2c179"/><text x="550" y="${137 + i * 70}" text-anchor="end" font-size="25" font-weight="800" fill="#fbf6ea">${i + 1}</text>`).join('')}`;
-const card = ([a, t, d, s, repo, who, live]) => `<article>${a.includes('.') ? `<img src="${a}" width="1000" height="500" loading="lazy" alt="${t} schedule table listing course, section, instructor, room and timeslot">` : `<svg viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" font-family="Jost,Arial,sans-serif" aria-hidden="true">${art[a]}</svg>`}<div><h3>${t}</h3><p>${d}</p>${who ? `<p class="role2">${who}</p>` : ''}<p class="stack">${s}</p>${live ? `<a class="btn dark" href="${live}" target="_blank" rel="noopener" aria-label="${t} live demo">Live demo</a>` : ''}${repo ? `<a class="${live ? 'src' : 'btn dark'}" href="https://github.com/${repo}" target="_blank" rel="noopener" aria-label="${t} code on GitHub">${live ? 'Code on GitHub' : 'View code'}</a>` : ''}</div></article>`;
+const todo = t => `<span class="todo">To add: ${t}</span>`;
+const card = ({ pic, alt, live, name, tag, problem, does, points, mine, stack, repo }) => `<article>${pic.includes('.') ? `<img src="${pic}" width="1000" height="500" loading="lazy" alt="${alt}">` : `<svg viewBox="0 0 640 320" preserveAspectRatio="xMidYMid slice" font-family="Jost,Arial,sans-serif" aria-hidden="true">${art[pic]}</svg>`}<div><span class="tag alt">${tag}</span><h3>${name}</h3><p><b>Problem.</b> ${problem}</p><p><b>Solution.</b> ${does}</p><ul>${points.map(p => `<li>${p}</li>`).join('')}</ul><p class="mine"><b>My part.</b> ${mine}</p><p class="stack">${stack}</p><p class="go">${live ? `<a class="btn dark" href="${live}" target="_blank" rel="noopener" aria-label="${name} live demo">Live demo</a>` : ''}<a class="btn ${live ? 'line' : 'dark'}" href="https://github.com/${repo}" target="_blank" rel="noopener" aria-label="${name} code on GitHub">View code</a></p></div></article>`;
 $('git').innerHTML = [
-  ['img/classsync.webp', 'ClassSync', 'A university timetable manager. It refuses a class when the instructor or room is already taken, or when a lab is put in a theory room.', 'React, Express, MongoDB', 'atikurNSU/ClassSync', '', 'https://classsync-beta.vercel.app'],
-  ['exam', 'Online Exam Proctoring', 'An online exam platform that checks the student\'s face against their registered one and ends the exam if they switch tabs.', 'React, Express, MongoDB, face-api.js', 'atikurNSU/online-exam-proctoring-system', '', 'https://online-exam-proctoring-system-tau.vercel.app'],
-  ['rank', 'Search Result Ranking', 'Learning-to-rank on the MS MARCO dataset, using text features such as BM25 and TF-IDF to put the best passages first.', 'Python, pandas, scikit-learn, XGBoost', 'adritobhuiyan-cse/Search-Result-Ranking-Optimization-Using-Learning-to-Rank-Techniques', 'Team project. My part: text cleaning and missing-value handling.']
+  { pic: 'img/classsync.webp', alt: 'ClassSync schedule table listing course, section, instructor, room and timeslot', live: 'https://classsync-beta.vercel.app/', name: 'ClassSync', tag: 'Live, full-stack web app', repo: 'atikurNSU/ClassSync', stack: 'React, Express, MongoDB, Tailwind CSS',
+    problem: 'A timetable with two classes in one room, or one instructor in two places, is only noticed when people turn up.', does: 'A timetable manager that checks every entry before saving it.',
+    points: ['One conflict module runs on both create and update, for instructor clashes, room clashes and lab or theory room type.', 'All problems come back in one response, so the user fixes them together.', 'Still open: automated tests, sign-in, and the club-hour rule in the API.'], mine: `Published on my GitHub. ${todo('the parts you built')}` },
+  { pic: 'img/exam.webp', alt: 'A quiz page with a timer and the camera box, using sample questions', live: 'https://online-exam-proctoring-system-tau.vercel.app/', name: 'Online Exam Proctoring', tag: 'Live, full-stack web app', repo: 'atikurNSU/online-exam-proctoring-system', stack: 'React, Express, MongoDB, face-api.js',
+    problem: 'In an online exam, nobody can see who is really sitting it.', does: 'An exam platform that checks identity while the exam is running.',
+    points: ['Compares the live face with the registered one every 3 seconds.', 'Submits and flags the exam if the face does not match, no face is visible, or the student leaves the tab.', 'Stores numbers that describe the face, never a photo or video, and hashes passwords.'], mine: `Published on my GitHub. ${todo('the parts you built')}` },
+  { pic: 'rank', name: 'Search Result Ranking', tag: 'Machine learning, team project', repo: 'adritobhuiyan-cse/Search-Result-Ranking-Optimization-Using-Learning-to-Rank-Techniques', stack: 'Python, pandas, scikit-learn, XGBoost',
+    problem: 'Keyword matching alone often puts the best passage too far down the results.', does: 'A learning-to-rank pipeline on the MS MARCO dataset.',
+    points: ['18 features per query and passage pair, including BM25 and TF-IDF similarity.', 'Training and test sets are split by query, so no query appears in both.', 'Measured with NDCG, MAP and MRR.'], mine: 'Text cleaning and missing-value handling for the full dataset.' }
 ].map(card).join('');
 /* NSU ACM SC. To add a picture, put it in img/acm/ and add a row: file, width, height, caption, description. */
 $('shots').innerHTML = [
@@ -29,7 +34,8 @@ $('shots').innerHTML = [
   ['capstone-spring-2025.webp', 1500, 652, 'Innovation Challenge Season 16, Spring 2025', 'Finalists and visitors at the Innovation Challenge and ECE capstone showcase in the NSU plaza'],
   ['technovation-stage.webp', 1200, 521, 'Technovation 2.0 closing ceremony, November 2019', 'Prize winners standing on stage behind a flower-lined table'],
   ['technovation-robots.webp', 1200, 520, 'Robo soccer at Technovation 2.0, November 2019', 'Two wooden robots facing a tennis ball on a small green football pitch']
-].map(([f, w, h, c, alt]) => `<figure style="--r:${w / h}"><img src="img/acm/${f}" width="${w}" height="${h}" loading="lazy" alt="${alt}"><figcaption>${c}</figcaption></figure>`).join('');
+].map(([f, w, h, c, alt]) => `<figure data-hud="${c.split(',')[0].toLowerCase().replace(/[ .]+/g, '-')}" style="--r:${w / h}"><img src="img/acm/${f}" width="${w}" height="${h}" loading="lazy" alt="${alt}"><figcaption>${c}</figcaption></figure>`).join('');
+hudAll($('shots'));
 $('years').innerHTML = Object.entries({
   2026: [
     ['Cornell Tech AI & Society Masterclass', '30 Sep to 2 Oct', 'Taught by Professor Mor Naaman'],
@@ -166,7 +172,7 @@ document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { 
 /* depth: pictures lean towards the pointer, the hero layers drift apart. Uses `rotate` and `translate` so the scroll animations keep `transform`. */
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 if (!calm && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-  document.querySelectorAll('.shots,.cards article,.pics img,.moments figure,.exp li,.reel').forEach(e => {
+  document.querySelectorAll('.shots,.cards article,.hud .mon,.plan article,.reel').forEach(e => {
     e.classList.add('tilt');
     const max = e.offsetWidth > 520 ? 7 : 11;
     e.addEventListener('pointermove', v => {
@@ -230,7 +236,7 @@ if (swing.speed > 6 && ball.inZone(bat)) {
     scoreboard.add(shot.runs);
 }
 `.split('\n');
-  const LH = 24, tint = { hero: ['#e2c179', .62], work: ['#e2c179', .52], games: ['#e2c179', .52], acm: ['#e2c179', .52], about: ['#7a5822', .42], contact: ['#e2c179', .52] };
+  const LH = 24, tint = { hero: ['#e2c179', .62], tour: ['#7fa8ee', .34], work: ['#e2c179', .52], ghub: ['#7fa8ee', .34], skillz: ['#7fa8ee', .34], exper: ['#7fa8ee', .34], resea: ['#7fa8ee', .34], resum: ['#7a5822', .3], games: ['#e2c179', .52], acm: ['#e2c179', .52], about: ['#7a5822', .42], contact: ['#e2c179', .52] };
   const seen = new Set(), cv = [];
   let W = 0, H = 0, rows = 0, cols = [], last = 0, on = !calm;
   for (const k in tint) {
@@ -259,8 +265,8 @@ if (swing.speed > 6 && ball.inZone(bat)) {
     seen.forEach(paint);
   };
   addEventListener('resize', size); size(); document.fonts?.ready.then(() => seen.forEach(paint));
-  const b = $('bgGo'), say = () => { b.textContent = on ? 'Stop the moving code' : 'Start the moving code'; };
-  b.onclick = () => { on = !on; say(); if (on) requestAnimationFrame(step); }; say(); if (on) requestAnimationFrame(step);
+  const b = $('bgGo'), say = () => { b.textContent = on ? 'Pause the animations' : 'Play the animations'; };
+  b.onclick = () => { on = !on; say(); Scenes.pause(!on); document.documentElement.classList.toggle('still', !on); document.dispatchEvent(new Event('motion')); if (on) requestAnimationFrame(step); }; say(); if (on) requestAnimationFrame(step);
 
   /* headings decode as they arrive */
   if (!calm) document.querySelectorAll('section>.wrap>h2').forEach(h => new IntersectionObserver(([e], ob) => {

@@ -2,75 +2,122 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Atikur Rahman Shafi portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of Md. Atikur Rahman Shafi, a computer science and engineering student. Visitors read about the UniLens capstone and watch its animated story, see a draft paper on fraud risk scoring and GitHub projects, open ten interactive app demos (ride booking, rentals, safety, student records, restaurant, travel, air tickets, advising, mood, CV review), follow the path from member to Secretary of the NSU ACM Student Chapter, play a 3D cricket game, Snake, a typing test and a memory match. Near-black and champagne gold, code typing itself behind. Also: CV site, resume page.">
+<title>Atikur Rahman Shafi, AI Software Engineer</title>
+<meta name="claude:search" content="Portfolio website of Md. Atikur Rahman Shafi, an AI software engineer and computer science student. A 3D laptop drops in and shows a quick tour. Visitors read case studies (UniLens, explainable risk scoring), press a 3D skills keyboard, open ten app demos, read experience, research and resume, play small games and write a message. Black, champagne gold and navy. Also: CV site, resume page, developer portfolio.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Computer science student at North South University who builds web platforms and machine learning tools. See UniLens, explainable risk scoring, code, demos and resume.">
+<meta name="author" content="Md. Atikur Rahman Shafi">
+<meta name="theme-color" content="#0b0906">
+<link rel="canonical" href="https://atikurnsu.github.io/">
+<meta property="og:url" content="https://atikurnsu.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Atikur Rahman Shafi, AI Software Engineer">
+<meta property="og:description" content="Web platforms and machine learning tools, with case studies, code and live demos.">
+<meta property="og:image" content="https://atikurnsu.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Courgette&family=JetBrains+Mono:wght@500&family=Jost:wght@400..700&family=Noto+Serif+Bengali:wght@800&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="upgrade.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Md. Atikur Rahman Shafi","jobTitle":"AI Software Engineer","email":"mailto:atikur.shafi@northsouth.edu","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"affiliation":{"@type":"CollegeOrUniversity","name":"North South University"},"sameAs":["https://github.com/atikurNSU","https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256"]}</script>
+<script src="js/content.js"></script>
 </head>
 <body>
+<a class="skip" href="#work">Skip to projects</a>
 <header id="top">
   <a class="brand" href="#top">Shafi</a>
-  <nav aria-label="Main"><a href="#work">Work</a><a href="#games">Games</a><a href="#acm">ACM</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main"><a href="#tour">Tour</a><a href="#work">Projects</a><a href="#github">GitHub</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#acm">Extracurricular</a><a href="#games">Games</a><a href="#about">About</a><a href="#education">Education</a><a href="#contact">Contact</a><a class="cta" href="#resume">Resume</a></nav>
 </header>
 
 <main>
 <section class="hero" aria-label="Introduction">
-  <p class="role">Computer science &amp; engineering student</p>
-  <h1 class="word" aria-label="Portfolio"></h1>
-  <i class="corner a"></i><i class="corner b"></i>
+  <p class="role">AI Software Engineer <i>|</i> Computer Science Student <i>|</i> Software Developer</p>
+  <div class="word" aria-hidden="true"></div>
   <div class="glass facts">
     <p class="big"><b id="cnt">16</b><span>projects<em>built so far</em></span></p>
-    <p class="mid">Innovation showcases organised <b>4</b></p>
+    <p class="mid"><a href="#github"><b>5</b> live on the web</a></p>
   </div>
   <div class="glass does">
-    <h2>What I do</h2>
-    <ul><li>Software engineering</li><li>Cybersecurity research</li><li>Tech event leadership</li></ul>
+    <h2>What I bring</h2>
+    <ul><li>Software engineering</li><li>AI and machine learning</li><li>Real-world problem solving</li></ul>
   </div>
   <i class="lit" aria-hidden="true"></i>
-  <img class="me" src="img/shafi.webp" width="754" height="1244" alt="Shafi in a dark suit, smiling and holding the bound UniLens capstone report">
+  <img class="me" src="img/shafi.webp" width="754" height="1244" fetchpriority="high" alt="Shafi in a dark suit, smiling and holding the bound UniLens capstone report">
   <div class="intro">
     <p class="hi">Hi, I'm</p>
-    <p class="name">Atikur Rahman Shafi</p>
-    <div class="glass"><p>A CSE student at <b>North South University</b> with a solid base in <b>Java, SQL and software engineering</b>, now looking for a software engineering internship.</p>
-    <p class="go"><a class="btn" href="#work">See my work</a><a class="btn line" href="#games">Play my games</a></p></div>
+    <h1 class="name">Atikur Rahman Shafi</h1>
+    <div class="glass"><p>Building intelligent, scalable, and production-ready software systems by combining AI, machine learning, and modern software engineering.</p>
+    <p class="live">Open to internships and junior roles</p>
+    <p class="go"><a class="btn" href="#work">View projects</a><a class="btn line" data-resume href="resume/Atikur-Rahman-Shafi-Resume.pdf" download>Download resume</a><a class="btn line" href="#contact">Contact</a></p>
+    <p class="soc"><a href="https://github.com/atikurNSU" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.500 9.500 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .600 1.400.200 2.400.100 2.700.700.700 1 1.600 1 2.700 0 3.900-2.300 4.700-4.600 5 .400.300.700.900.700 1.900V21c0 .300.200.600.700.500A10 10 0 0 0 12 2z"/></svg>GitHub</a><a href="https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3a2 2 0 1 0 0 4.100A2 2 0 0 0 4 3zM2.300 8.700h3.400V21H2.300zM8.200 8.700h3.200v1.700c.5-.9 1.700-2 3.600-2 3.700 0 4.500 2.300 4.500 5.500V21h-3.400v-6.300c0-1.600-.2-3.200-2.200-3.200s-2.300 1.500-2.300 3.100V21H8.200z"/></svg>LinkedIn</a></p></div>
   </div>
+</section>
+
+<section class="tour" id="tour" aria-label="Quick tour">
+  <div class="wrap"><h2>The one-minute tour</h2><p class="lead">Pick a tab on the laptop.</p></div>
+  <div class="lap" id="lap"><div class="os" id="os"><div class="osbar"><i></i><i></i><i></i><span>shafi@portfolio</span></div><div class="boot" id="boot" aria-hidden="true"></div><div class="pane" id="pane" role="tabpanel" tabindex="0" aria-live="polite"></div><div class="dock" id="dock" role="tablist" aria-label="Tour"></div></div></div>
 </section>
 
 <section class="work" id="work">
   <div class="wrap">
-    <h2>Selected work</h2>
+    <h2>Featured projects</h2>
+    <div class="anc" id="unilens"></div>
     <article class="uni">
       <div class="shots">
         <figure class="win"><span class="bar"><i></i><i></i><i></i><small>unilens.pythonanywhere.com</small></span><img src="img/unilens-home.webp" width="1400" height="873" loading="lazy" alt="UniLens home page: a student picks support needs and three universities re-sort by how well they cover them"></figure>
         <img class="phone" src="img/unilens-display.webp" width="519" height="750" loading="lazy" alt="UniLens display settings: text size, high contrast, reduced motion and easy-read mode">
       </div>
       <div class="txt">
-        <span class="tag">Senior design project</span>
+        <p class="tags"><span class="tag">Live</span><span class="tag alt">Senior design project, team of three</span></p>
         <h3>UniLens</h3>
-        <p>A web platform that helps students with disabilities in Bangladesh find a university that can support them. Students pick the support they need, compare universities, plan admission and send formal requests. Universities answer through their own secure portal.</p>
-        <p>One rule runs through it: a facility nobody has verified is never shown as missing, and an estimate is never shown as confirmed.</p>
-        <dl><div><dt>75</dt><dd>automated tests passing</dd></div><div><dt>5</dt><dd>types of user</dd></div><div><dt>60</dt><dd>support needs</dd></div></dl>
-        <p class="note"><b>Invited to present.</b> The NSU Registrar scheduled a formal presentation to the university authority on 19 November 2026.</p>
+        <p>A web platform that helps students with disabilities in Bangladesh find a university that can support them, plan admission and send formal support requests. Universities answer through their own secure portal.</p>
+        <dl><div><dt>75</dt><dd>automated tests passing</dd></div><div><dt>5</dt><dd>types of user</dd></div><div><dt>4</dt><dd>tested releases</dd></div></dl>
         <p class="stack">Python, Django, SQLite, JavaScript, Gemini API</p>
-        <p><a class="btn dark" href="https://unilens.pythonanywhere.com" target="_blank" rel="noopener">Open the live site</a></p>
+        <p class="go"><a class="btn dark" href="https://unilens.pythonanywhere.com" target="_blank" rel="noopener">Open the live site</a></p>
+        <span class="todo">To add: the GitHub link for UniLens, if the code can be public</span>
       </div>
+      <dl class="case">
+        <div><dt>Problem</dt><dd>A student who needs a lift, a scribe or extra exam time has no single place to check which university offers it before applying.</dd></div>
+        <div><dt>Solution</dt><dd>Students choose from 60 support needs. The platform compares them with each university's recorded facilities and explains every match, need by need.</dd></div>
+        <div><dt>My part</dt><dd>One of three team members. We shared development, field work, documentation and presentation. I also animated the UniLens story below. <span class="todo">To add: the modules you built yourself</span></dd></div>
+        <div><dt>Outcome</dt><dd>Deployed publicly. The NSU Registrar invited the team to present it to the university authority. In a small field survey of 20 students, 98% of answers agreed with the problems and services we described.</dd></div>
+      </dl>
+      <div class="arch">
+        <div class="v3" id="archV" role="img" aria-label="UniLens architecture as five stacked layers, with requests moving between the browser and the database"></div>
+        <div><h4>How it is built</h4><ol id="archL">
+          <li><button type="button"><b>Browser</b>Computer or phone, with large text, high contrast and easy-read modes</button></li>
+          <li><button type="button"><b>Pages</b>Django templates, CSS and plain JavaScript</button></li>
+          <li><button type="button"><b>Security</b>Role and permission checks, CSRF protection, login lockout, idle timeout</button></li>
+          <li><button type="button"><b>Application</b>Core, universities, admissions, portal and assistant. The assistant calls Gemini when a key is set.</button></li>
+          <li><button type="button"><b>Data</b>SQLite, private document storage and an access log</button></li>
+        </ol></div>
+      </div>
+      <details class="deep"><summary>Engineering decisions and challenges</summary><div>
+        <section><h4>Unknown is not the same as no</h4><p>Availability and evidence are separate fields. A facility nobody has verified shows as missing information, with a link to ask the university. It is never shown as unavailable.</p></section>
+        <section><h4>No single score</h4><p>Matching returns met, partial, not met or missing for each need. One number would hide the detail a student depends on.</p></section>
+        <section><h4>Server-rendered on purpose</h4><p>Django templates with little JavaScript load fast on low-cost phones and are easier to keep accessible than a client-side app.</p></section>
+        <section><h4>The assistant can fail safely</h4><p>It reads UniLens records first. If the language model is missing or fails, it falls back to a rule-based guide. A limit of 30 messages per 10 minutes protects the service.</p></section>
+        <section><h4>A permission bug, found and fixed</h4><p>One university's portal account could change another university's data. The team fixed it in version 3 and added cross-university permission tests.</p></section>
+        <section><h4>Known limits</h4><p>Most university data is still a labelled estimate. Web-grounded answers were tested against a local stand-in for Gemini. SQLite suits a pilot, and PostgreSQL is the planned next step.</p></section>
+      </div></details>
       <div class="film">
         <div class="reel"><video id="story" src="video/unilens-story.mp4" poster="img/unilens-story.webp" preload="none" playsinline controls aria-label="UniLens animated story, 3 minutes 14 seconds, with English captions"></video><button id="storyGo" aria-label="Play the UniLens animated story"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 11v26l21-13z" fill="currentColor"/></svg></button></div>
         <div><h4>The UniLens story</h4><p>Rafi can't get past the stairs, Nabila needs an exam scribe, and nobody tells Mim her exam room has moved. See how UniLens changes the day for all three.</p><p class="cr"><b>Animated by Shafi</b>3 min 14 s, English captions</p></div>
       </div>
-      <p class="credit">Built as a team with Sajedul Islam Tahmid and Sadia Islam Neepa, supervised by Dr. Shazzad Hosain. It is a research prototype: most university data is still a labelled demonstration estimate.</p>
+      <p class="credit">Built with Sajedul Islam Tahmid and Sadia Islam Neepa, supervised by Dr. Shazzad Hosain.</p>
     </article>
 
-    <article class="paper" id="research">
+    <div class="anc" id="risk"></div>
+    <article class="paper">
       <div class="txt">
-        <span class="tag">Project draft paper</span>
-        <h3>A Lightweight, Explainable Multi-Signal Risk Scoring Framework for Financial Audit Logs</h3>
-        <p class="by">Muhammad Shafayat Oshman, <b>Md. Atikur Rahman Shafi</b>, Sadia Islam Neepa<br>North South University</p>
+        <p class="tags"><span class="tag">Live demo</span><span class="tag">Draft paper</span><span class="tag alt">Machine learning, team of three</span></p>
+        <h3>Explainable fraud risk scoring for financial audit logs</h3>
         <p>Banks log every login, payment and admin action, far more than anyone can read. This framework gives each user session a risk score from 0 to 100 and says why, so an analyst knows what to open first.</p>
-        <p>A Random Forest catches known attack patterns, an Isolation Forest flags unusual behaviour, and SHAP explains the main reasons behind the score.</p>
+        <p>A Random Forest catches known attack patterns, an Isolation Forest flags unusual behaviour, and SHAP lists the main reasons behind each score in a Streamlit dashboard.</p>
         <p class="stack">Python, scikit-learn, SHAP, Streamlit</p>
-        <p class="go"><a class="btn" href="https://audit-risk-scoring.streamlit.app/" target="_blank" rel="noopener" aria-label="Risk scoring dashboard live demo">Live demo</a></p>
+        <p class="mine"><b>My part.</b> Co-author with Muhammad Shafayat Oshman and Sadia Islam Neepa. <span class="todo">To add: which parts you wrote or coded</span></p>
+        <p class="go"><a class="btn" href="https://audit-risk-scoring.streamlit.app/" target="_blank" rel="noopener">Open the live demo</a><a class="btn line" href="https://github.com/atikurNSU/financial-audit-risk-scoring" target="_blank" rel="noopener">View code</a><a class="btn line" href="https://github.com/atikurNSU/financial-audit-risk-scoring/blob/main/paper/Risk_Scoring_Paper_FINAL_IEEE.pdf" target="_blank" rel="noopener">Read the draft</a></p>
       </div>
       <div class="lab">
         <h4>Try the score</h4>
@@ -80,20 +127,118 @@
         <label for="rA">Anomaly percentile, Isolation Forest <span id="rAv">75</span></label><input type="range" id="rA" min="0" max="100" value="75">
         <p class="eq">score = 0.7 &times; 100 &times; probability + 0.3 &times; percentile</p>
       </div>
+      <div class="wood"><div class="v3" id="woodV" role="img" aria-label="Nine decision trees voting, beside a cloud of normal sessions with one session drifting away from it"></div><p>Move the sliders. More of the nine trees vote fraud as the probability rises, and the lone session drifts from the crowd as the anomaly percentile rises. This picture is an illustration of the idea, not the trained model.</p></div>
       <div class="res3">
         <h4>F1 score on the held-out test period</h4>
         <ul><li><span>Synthetic audit logs</span><i><b style="width:89.2%"></b></i><strong>0.892</strong></li><li><span>Credit Card dataset</span><i><b style="width:85.5%"></b></i><strong>0.855</strong></li><li><span>IEEE-CIS dataset</span><i><b style="width:43.2%"></b></i><strong>0.432</strong></li></ul>
         <p>The best result is on synthetic logs made for the study, so real bank logs are the next test.</p>
       </div>
+      <details class="deep"><summary>Engineering decisions and challenges</summary><div>
+        <section><h4>No looking into the future</h4><p>Data is split by time, 80% to train and the latest 20% to test. Each feature compares a session only with that user's earlier sessions, and this was checked.</p></section>
+        <section><h4>Weights fixed before testing</h4><p>The 0.7 and 0.3 weights were chosen before looking at test results. A check on training data put them within 0.007 F1 of the best values.</p></section>
+        <section><h4>Fast enough for triage</h4><p>Scoring takes about 13 ms per 1,000 sessions on a two-core CPU.</p></section>
+        <section><h4>Known limits</h4><p>The audit logs are synthetic, because no public dataset has logins, admin actions and payments for the same users. IEEE-CIS is much harder, at 0.432 F1. Real bank logs are the next test.</p></section>
+      </div></details>
     </article>
 
-    <p class="strip"><span>On GitHub</span></p>
+    <p class="strip"><span>Code on GitHub</span></p>
     <div class="cards" id="git"></div>
-    <p class="strip"><span>Web app projects</span></p>
+
+    <p class="strip"><span>Planned next</span></p>
+    <div class="plan">
+      <article><span class="tag alt">Planned</span><h3>AI Research Assistant</h3><p>Upload PDFs, ask questions, and get answers that cite the page they came from.</p><ul><li>Chunking, embeddings and vector search</li><li>Source citations and conversation history</li><li>A test set that measures retrieval quality</li></ul><p class="stack">Planned stack: Python, FastAPI, React, PostgreSQL, pgvector</p></article>
+      <article><span class="tag alt">Planned</span><h3>Production-ready SaaS app</h3><p>A project management app built the way a team would ship one.</p><ul><li>Sign-in with JWT and role-based access</li><li>REST API with Redis caching</li><li>Automated tests, Docker and CI/CD</li></ul><p class="stack">Planned stack: PostgreSQL, Redis, Docker, GitHub Actions</p></article>
+    </div>
+
+    <p class="strip"><span>Interactive app demos</span></p>
     <div class="cards" id="cards"></div>
-    <p class="strip"><span>Coursework projects</span></p>
-    <div class="cards seven" id="course"></div>
-    <p class="small">These ten open as interactive demos, rebuilt from scratch with AI help and filled with sample data. Each has its own SQLite database: here it runs inside your browser, and the GitHub version runs it on a Node.js server. ClassSync is also shown with sample data; the exam and search pictures are illustrations.</p>
+    <details class="more"><summary>Show seven more coursework demos</summary><div class="cards seven" id="course"></div></details>
+    <p class="small">These ten open as interactive demos, rebuilt from scratch with AI help and filled with sample data. Each has its own SQLite database: here it runs inside your browser, and the GitHub version runs it on a Node.js server. The ClassSync and exam pictures use sample data, and the search picture is an illustration.</p>
+  </div>
+</section>
+
+<section class="ghub" id="github">
+  <div class="wrap">
+    <div class="ghead">
+      <div><h2>My GitHub</h2>
+        <p>My code lives here: web apps, machine learning, a 3D cricket game and ten small apps. Read it, run it, or open the ones that are already live.</p>
+        <dl><div><dt>5</dt><dd>projects live on the web</dd></div><div><dt>15</dt><dd>project repositories</dd></div><div><dt>10</dt><dd>small apps, each with its own tests</dd></div></dl>
+        <p class="go"><a class="btn" href="https://github.com/atikurNSU" target="_blank" rel="me noopener">Open my GitHub</a></p></div>
+      <a class="gprof" href="https://github.com/atikurNSU" target="_blank" rel="noopener" aria-label="Open github.com/atikurNSU"><figure data-hud="github.com/atikurNSU"><img src="img/github/banner.svg" width="1280" height="520" loading="lazy" alt="The banner of my GitHub profile: my name on the big screen of a floodlit cricket stadium"></figure></a>
+    </div>
+    <div class="v3 big3" id="gitV" role="img" aria-label="A small city at night where each of the 15 towers is one repository. Taller towers hold more code. The same repositories are linked below."></div>
+    <p class="keyinfo" id="gitI" role="status">Each tower is a repository, and taller means more code. Press one to see what it is.</p>
+    <h3 class="gh3">Live right now</h3>
+    <div class="lives">
+      <article class="w3"><figure data-hud="atikurnsu.github.io/ghorer-math-cricket" data-live><video data-auto muted loop playsinline preload="none" poster="img/github/cricket-play.webp" src="img/github/cricket-play.mp4" width="800" height="450" aria-label="Gameplay: a six in the floodlit stadium"></video></figure><div><h4>Ghorer Math Cricket</h4><p>3D cricket in the browser. Swing a real stick at your webcam, or use touch, mouse or keys.</p><p class="host">Live on GitHub Pages</p><p class="go"><a class="btn" href="https://atikurnsu.github.io/ghorer-math-cricket/" target="_blank" rel="noopener" aria-label="Open Ghorer Math Cricket live">Open live</a><a class="btn line" href="https://github.com/atikurNSU/ghorer-math-cricket" target="_blank" rel="noopener" aria-label="Ghorer Math Cricket code on GitHub">Code</a></p></div></article>
+      <article class="w3"><figure data-hud="unilens.pythonanywhere.com" data-live><img src="img/unilens-home.webp" width="1400" height="873" loading="lazy" alt="UniLens home page with three universities compared by support need"></figure><div><h4>UniLens</h4><p>Helps students with disabilities in Bangladesh find a university that can support them. Team capstone.</p><p class="host">Live on PythonAnywhere</p><p class="go"><a class="btn" href="https://unilens.pythonanywhere.com/" target="_blank" rel="noopener" aria-label="Open UniLens live">Open live</a><a class="btn line" href="#unilens">Case study</a></p></div></article>
+      <article class=""><figure data-hud="classsync-beta.vercel.app" data-live><img src="img/github/classsync-live.webp" width="1200" height="675" loading="lazy" alt="The live ClassSync timetable with sample classes"></figure><div><h4>ClassSync</h4><p>University timetables that refuse clashes. Try adding a class.</p><p class="host">Live on Vercel</p><p class="go"><a class="btn" href="https://classsync-beta.vercel.app/" target="_blank" rel="noopener" aria-label="Open ClassSync live">Open live</a><a class="btn line" href="https://github.com/atikurNSU/ClassSync" target="_blank" rel="noopener" aria-label="ClassSync code on GitHub">Code</a></p></div></article>
+      <article class=""><figure data-hud="online-exam-proctoring-system-tau.vercel.app" data-live><img src="img/exam.webp" width="1000" height="500" loading="lazy" alt="A quiz page with a timer and the camera box, using sample questions"></figure><div><h4>Online Exam Proctoring</h4><p>Quizzes that check the face on the webcam while the exam runs.</p><p class="host">Live on Vercel</p><p class="go"><a class="btn" href="https://online-exam-proctoring-system-tau.vercel.app/" target="_blank" rel="noopener" aria-label="Open Online Exam Proctoring live">Open live</a><a class="btn line" href="https://github.com/atikurNSU/online-exam-proctoring-system" target="_blank" rel="noopener" aria-label="Online Exam Proctoring code on GitHub">Code</a></p></div></article>
+      <article class=""><figure data-hud="audit-risk-scoring.streamlit.app" data-live><img src="img/github/risk-scoring.svg" width="1000" height="490" loading="lazy" alt="Share of sessions that were real attacks by score band, on synthetic test data: low 0.5%, medium 13.2%, high 83%, critical 100%"></figure><div><h4>Audit risk scoring</h4><p>A 0 to 100 risk score for each session, with its reasons. The app may need a moment to wake up.</p><p class="host">Live on Streamlit</p><p class="go"><a class="btn" href="https://audit-risk-scoring.streamlit.app/" target="_blank" rel="noopener" aria-label="Open Audit risk scoring live">Open live</a><a class="btn line" href="https://github.com/atikurNSU/financial-audit-risk-scoring" target="_blank" rel="noopener" aria-label="Audit risk scoring code on GitHub">Code</a></p></div></article>
+    </div>
+    <h3 class="gh3">Ten small apps</h3>
+    <figure class="strip10"><img src="img/github/demos.svg" width="1280" height="222" loading="lazy" alt="Moving strip of screens from the ten small apps"></figure>
+    <div class="ten"><div><h4>University</h4><ul><li><a href="https://github.com/atikurNSU/university-advising" target="_blank" rel="noopener">Course advising</a></li><li><a href="https://github.com/atikurNSU/student-management" target="_blank" rel="noopener">Student records</a></li><li><a href="https://github.com/atikurNSU/cv-review-system" target="_blank" rel="noopener">CV review</a></li></ul></div><div><h4>Travel</h4><ul><li><a href="https://github.com/atikurNSU/uber-clone" target="_blank" rel="noopener">Ride booking</a></li><li><a href="https://github.com/atikurNSU/air-ticket-management" target="_blank" rel="noopener">Air tickets</a></li><li><a href="https://github.com/atikurNSU/travel-app" target="_blank" rel="noopener">Bangladesh trips</a></li></ul></div><div><h4>Everyday</h4><ul><li><a href="https://github.com/atikurNSU/restaurant-management" target="_blank" rel="noopener">Restaurant</a></li><li><a href="https://github.com/atikurNSU/rental-marketplace" target="_blank" rel="noopener">Rentals</a></li><li><a href="https://github.com/atikurNSU/women-safety-app" target="_blank" rel="noopener">Women's safety</a></li><li><a href="https://github.com/atikurNSU/mental-health-app" target="_blank" rel="noopener">Mood log</a></li></ul></div></div>
+  </div>
+</section>
+
+<section class="skillz" id="skills">
+  <div class="wrap">
+    <h2>Technical skills</h2>
+    <p class="lead">Every key is a tool I have used or studied. Press one to see where.</p>
+    <div class="v3" id="keysV" role="img" aria-label="A 3D keyboard with one key for each technology. The same skills are listed as text below."></div>
+    <p class="keyinfo" id="keyI" role="status"><b>Python</b> UniLens, risk scoring and search ranking</p>
+    <div class="sk" id="sk"></div>
+  </div>
+</section>
+
+<section class="exper" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Each step is a role, oldest on the left. Pick one to read about it.</p>
+    <div class="v3 big3" id="pathV" role="img" aria-label="Four rising steps on a circuit board: administrative work, NSU ACM, research and UniLens. The same roles are described below."></div>
+    <ol class="path">
+      <li id="xUni"><time>Summer to Fall 2026</time><div><p class="win2" aria-hidden="true"><i></i><i></i><i></i>~/experience/unilens</p><h3>Software engineer, UniLens capstone team</h3><p>North South University, CSE499A and CSE499B</p><ul><li>Helped take UniLens from requirements and prototype to a public deployment through four tested releases.</li><li>Shared development, field work with the Bangladesh Protibondhi Foundation, documentation and presentation in a team of three.</li></ul><a href="#unilens">Read the case study</a></div></li>
+      <li id="xRes"><time>Ongoing</time><div><p class="win2" aria-hidden="true"><i></i><i></i><i></i>~/experience/security-research</p><h3>Cybersecurity research project</h3><p>North South University</p><ul><li>Reviewing literature and analysing threats, vulnerabilities and defence techniques.</li><li>Co-author of the draft paper on explainable risk scoring for audit logs.</li></ul><a href="#research">See the research</a></div></li>
+      <li id="xAcm"><time>May 2024 to 2026</time><div><p class="win2" aria-hidden="true"><i></i><i></i><i></i>~/experience/nsu-acm</p><h3>Secretary, NSU ACM Student Chapter</h3><p>Executive Member</p><ul><li>Organised the University Hackathon and four Innovation Challenge Project Showcases.</li><li>Coordinated workshops and seminars with faculty, industry professionals and student volunteers.</li></ul><a href="#acm">See the journey</a></div></li>
+      <li id="xAdmin"><time>Feb 2024 to present</time><div><p class="win2" aria-hidden="true"><i></i><i></i><i></i>~/experience/nsu-admin</p><h3>University administrative work</h3><p>North South University</p><ul><li>Manage documentation, data records and correspondence, and support event logistics and reports.</li></ul></div></li>
+      <li class="todo"><time>To add</time><div><h3>Internship or startup work</h3><p>Company, role, dates and what you built, when you have it.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="resea" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="lead">I'm interested in explainable machine learning, fraud and insider-threat detection, and accessible technology.</p>
+    <div class="v3 big3" id="labV" role="img" aria-label="A globe of connected points being scanned, with a shield inside and four studies in orbit. The same studies are listed below."></div>
+    <div class="rows">
+      <article id="rRisk"><div class="side"><span class="tag">Draft, not yet published</span><ol class="stage3" aria-label="Progress"><li class="done">Study</li><li class="now" aria-current="step">Draft</li><li class="">Published</li></ol></div><div><h3>A Lightweight, Explainable Multi-Signal Risk Scoring Framework for Financial Audit Logs</h3><p class="by">Muhammad Shafayat Oshman, <b>Md. Atikur Rahman Shafi</b>, Sadia Islam Neepa. North South University</p><p>Combines a Random Forest and an Isolation Forest into one explainable score, tested on synthetic audit logs and two public card-fraud datasets.</p><a href="#risk">Try the score and see the results</a></div></article>
+      <article id="rCyber"><div class="side"><span class="tag">Ongoing</span><ol class="stage3" aria-label="Progress"><li class="now" aria-current="step">Study</li><li class="">Draft</li><li class="">Published</li></ol></div><div><h3>Cybersecurity research project, NSU</h3><p>Literature review and analysis of security threats, vulnerabilities and defence techniques, with the method and findings being written up.</p></div></article>
+      <article id="rUni"><div class="side"><span class="tag">Technical report</span><ol class="stage3" aria-label="Progress"><li class="done">Study</li><li class="done">Report written</li></ol></div><div><h3>UniLens capstone report</h3><p>57 pages on requirements, architecture, matching, testing, security checks and a field survey, written by the capstone team in Fall 2026.</p><a href="#unilens">Read the case study</a></div></article>
+      <article id="rNext"><div class="side"><span class="tag alt">Proposed</span><ol class="stage3" aria-label="Progress"><li class="now" aria-current="step">Plan</li><li class="">Study</li><li class="">Draft</li></ol></div><div><h3>What comes next</h3><p>Testing the risk framework on the CMU CERT insider-threat dataset, and writing up the UniLens field survey and evidence-aware matching as papers.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="acm" id="acm">
+  <div class="wrap">
+    <h2>Extracurricular</h2>
+    <div class="ahead">
+      <h3>NSU ACM Student Chapter</h3>
+      <div><p>ACM, the Association for Computing Machinery, is an international computing society. NSU ACM SC is its student chapter at North South University, and I grew there from a member into its Secretary.</p>
+      <dl><div><dt>1947</dt><dd>ACM founded</dd></div><div><dt>190+</dt><dd>countries with ACM members</dd></div><div><dt>800+</dt><dd>colleges and universities with student chapters</dd></div></dl></div>
+    </div>
+    <ol class="climb" aria-label="My path in the chapter">
+      <li><h4>Member</h4><p>Where it started: joining the chapter as a student member.</p></li>
+      <li><time>May 2024 – 2026</time><h4>Secretary</h4><p>An Executive Member post, leading and coordinating the chapter's activities with faculty, industry professionals and student volunteers.</p>
+        <ul><li><b>1</b>University Hackathon organised</li><li><b>4</b>Innovation Challenge Project Showcases organised</li></ul>
+        <p>Plus workshops, seminars, competitions and networking events, from planning to logistics.</p></li>
+    </ol>
+    <div class="eh"><h3>Inside the chapter</h3><p>Moments and events from NSU ACM SC, some run with the ECE department.</p></div>
+    <div class="moments" id="shots"></div>
+    <div class="years" id="years"></div>
+    <p class="small">Dates from the <a href="https://ece.northsouth.edu/nsu-activities-and-services/acm-student-chapter/" target="_blank" rel="noopener">NSU ECE department</a>, the <a href="https://nsusc.acm.org/activities/events/" target="_blank" rel="noopener">chapter's website</a> and <a href="https://www.tbsnews.net/economy/corporates/nsu-acm-student-chapter-hosts-17th-innovation-challenge-1221751" target="_blank" rel="noopener">The Business Standard</a>. More on the <a href="https://www.facebook.com/nsuacmsc/" target="_blank" rel="noopener">chapter's Facebook page</a>. Photos: Season 17 by Snapshot Stories, via The Business Standard; the others from the NSU ECE department.</p>
   </div>
 </section>
 
@@ -107,7 +252,7 @@
         <h3 lang="bn">ঘরের মাঠ</h3>
         <p class="sub">Motion-controlled 3D cricket</p>
         <p>Stand in front of your webcam, hold any stick, and swing. The game tracks your body and the stick to judge timing and direction, all on your own device.</p>
-        <p class="go"><button class="btn" id="play">Play cricket</button></p>
+        <p class="go"><button class="btn" id="play">Play cricket</button><a class="btn line" href="https://github.com/atikurNSU/ghorer-math-cricket" target="_blank" rel="noopener">View code</a></p>
       </div>
     </article>
     <ul class="how"><li><b>Webcam and a stick</b>First-person batting with real swings. Loads about 17 MB the first time.</li><li><b>No camera? Still plays</b>Mouse, touch or keyboard work too.</li><li><b>Three modes</b>Run chase, challenges and net practice, with 2 to 20 overs.</li><li><b>In Bangla</b>Scoreboard, menus and commentary.</li></ul>
@@ -134,70 +279,67 @@
   </div>
 </section>
 
-<section class="acm" id="acm">
-  <div class="wrap">
-    <h2>Co-curricular</h2>
-    <div class="ahead">
-      <h3>NSU ACM Student Chapter</h3>
-      <div><p>ACM, the Association for Computing Machinery, is an international computing society. NSU ACM SC is its student chapter at North South University, and I grew there from a member into its Secretary.</p>
-      <dl><div><dt>1947</dt><dd>ACM founded</dd></div><div><dt>190+</dt><dd>countries with ACM members</dd></div><div><dt>800+</dt><dd>colleges and universities with student chapters</dd></div></dl></div>
-    </div>
-    <ol class="climb" aria-label="My path in the chapter">
-      <li><h4>Member</h4><p>Where it started: joining the chapter as a student member.</p></li>
-      <li><time>May 2024 – 2026</time><h4>Secretary</h4><p>An Executive Member post, leading and coordinating the chapter's activities with faculty, industry professionals and student volunteers.</p>
-        <ul><li><b>1</b>University Hackathon organised</li><li><b>4</b>Innovation Challenge Project Showcases organised</li></ul>
-        <p>Plus workshops, seminars, competitions and networking events, from planning to logistics.</p></li>
-    </ol>
-    <div class="eh"><h3>Inside the chapter</h3><p>Moments and events from NSU ACM SC, some run with the ECE department.</p></div>
-    <div class="moments" id="shots"></div>
-    <div class="years" id="years"></div>
-    <p class="small">Dates from the <a href="https://ece.northsouth.edu/nsu-activities-and-services/acm-student-chapter/" target="_blank" rel="noopener">NSU ECE department</a>, the <a href="https://nsusc.acm.org/activities/events/" target="_blank" rel="noopener">chapter's website</a> and <a href="https://www.tbsnews.net/economy/corporates/nsu-acm-student-chapter-hosts-17th-innovation-challenge-1221751" target="_blank" rel="noopener">The Business Standard</a>. More on the <a href="https://www.facebook.com/nsuacmsc/" target="_blank" rel="noopener">chapter's Facebook page</a>. Photos: Season 17 by Snapshot Stories, via The Business Standard; the others from the NSU ECE department.</p>
-  </div>
-</section>
-
 <section class="about" id="about">
   <div class="wrap">
     <h2>About me</h2>
     <div class="top">
-      <div class="pics"><img src="img/lake.webp" width="1280" height="853" loading="lazy" alt="Shafi in a khaki jacket beside a lake with green hills"><img src="img/sky.webp" width="730" height="860" loading="lazy" alt="Shafi smiling in a football shirt under a wide blue sky"><img src="img/pier.webp" width="640" height="800" loading="lazy" alt="Shafi leaning on a railing by the water"></div>
-      <div class="bio"><p>I study computer science and engineering in Dhaka and spend my time between code, cybersecurity research and running tech events.</p>
-      <p>As Secretary of the NSU ACM Student Chapter I led workshops, seminars, hackathons and project showcases with faculty, industry professionals and student volunteers. I'd like to bring that mix of engineering and teamwork to an internship.</p>
-      <h3>Education</h3><p><b>BSc in Computer Science &amp; Engineering</b><br>North South University<br>CGPA 3.28 / 4.00, expected graduation 2026</p>
-      <h3>Languages</h3><p>Bangla (native), English (professional)</p></div>
+      <div class="pics"><figure data-hud="shafi_lake.webp"><img src="img/lake.webp" width="1280" height="853" loading="lazy" alt="Shafi in a khaki jacket beside a lake with green hills"></figure><figure data-hud="shafi_sky.webp"><img src="img/sky.webp" width="730" height="860" loading="lazy" alt="Shafi smiling in a football shirt under a wide blue sky"></figure><figure data-hud="shafi_pier.webp"><img src="img/pier.webp" width="640" height="800" loading="lazy" alt="Shafi leaning on a railing by the water"></figure></div>
+      <div class="bio"><p>I'm a computer science student in Dhaka who likes software that has to work for real people, with real constraints.</p>
+      <p>UniLens taught me that most. A student with a disability can't act on a guess, so the system had to say what it knows, how it knows it, and what it doesn't. That shaped the database, the matching and the tests.</p>
+      <p>My research side is similar. A fraud score is only useful if an analyst can see why it is high, so I work on models that explain themselves.</p>
+      <p>I'm looking for a team where I can build backend and AI features, have my code reviewed, and get better at both.</p></div>
     </div>
-    <p class="strip"><span>Experience</span></p>
-    <ol class="exp">
-      <li><time>May 2024 – 2026</time><h3>Secretary, NSU ACM Student Chapter</h3><p>Coordinated the chapter's workshops, seminars and technical events. Organised the University Hackathon and four Innovation Challenge Project Showcases. <a href="#acm">See the journey</a>.</p></li>
-      <li><time>Feb 2024 – present</time><h3>University administrative work, NSU</h3><p>Support events, reports, documentation and records, and coordinate between departments, faculty and students.</p></li>
-      <li><time>Ongoing</time><h3>Cybersecurity research, NSU</h3><p>Reviewing literature and analysing threats, vulnerabilities and defence techniques. Co-author of a <a href="#research">draft paper on risk scoring</a> for financial audit logs.</p></li>
-    </ol>
-    <p class="strip"><span>Skills</span></p>
-    <dl class="skills">
-      <div><dt>Languages</dt><dd>Java, C</dd></div><div><dt>Databases</dt><dd>MySQL, Oracle SQL</dd></div>
-      <div><dt>Concepts</dt><dd>Data structures &amp; algorithms, OOP, DBMS, operating systems, AI, machine learning</dd></div>
-      <div><dt>Tools</dt><dd>Git, GitHub, VS Code, Microsoft Office, Excel, ChatGPT, Gemini</dd></div>
-      <div><dt>Used in projects</dt><dd>Python, JavaScript, Django, React, Node.js, Express, MongoDB, SQLite, scikit-learn</dd></div>
-      <div><dt>People</dt><dd>Leadership, communication, public speaking, event management, problem solving</dd></div>
-    </dl>
+    <p class="strip" id="education"><span>Education and achievements</span></p>
+    <div class="edu">
+      <article><h3>Education</h3><p><b>BSc in Computer Science &amp; Engineering</b><br>North South University, Dhaka<br>CGPA 3.28 / 4.00, expected graduation 2026</p></article>
+      <article><h3>Coursework</h3><p>Data structures and algorithms, software engineering, database management systems, operating systems, artificial intelligence, machine learning</p></article>
+      <article><h3>Achievements</h3><p>Former Secretary, NSU ACM Student Chapter<br>Organiser, University Hackathon<br>Organiser, four Innovation Challenge showcases</p><span class="todo">To add: hackathon entries, coding contests and certificates</span></article>
+      <article><h3>Languages</h3><p>Bangla (native)<br>English (professional working proficiency)</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="resum" id="resume">
+  <div class="wrap">
+    <div class="cv"><button type="button" id="cvOpen" aria-label="View the full resume"><img src="resume/resume.webp" width="1405" height="1987" loading="lazy" alt="First page of the resume of Md. Atikur Rahman Shafi"></button>
+    <div><h2>Resume</h2><p>One page, as a PDF with selectable text that applicant tracking systems can read.</p><p class="upd">Last updated 25 December 2026</p>
+    <p class="go"><a class="btn dark" data-resume href="resume/Atikur-Rahman-Shafi-Resume.pdf" download>Download resume</a><button class="btn line" type="button" id="cvOpen2">View resume</button></p><p class="res" id="cvS" role="status"></p></div></div>
   </div>
 </section>
 
 <section class="contact" id="contact">
+  <div class="v3" id="chipV" aria-hidden="true"></div>
   <div class="wrap">
     <h2>Let's work together</h2>
-    <p>I'm open to software engineering internships. Email is the quickest way to reach me.</p>
+    <p>I'm open to internships and junior roles in software, backend and AI engineering, in Bangladesh or remote.</p>
+    <div class="talk">
+    <form id="mail" novalidate>
+      <label for="fN">Your name</label><input id="fN" name="name" autocomplete="name" maxlength="80" required>
+      <label for="fE">Your email</label><input id="fE" name="email" type="email" autocomplete="email" maxlength="120" required>
+      <label for="fM">Message</label><textarea id="fM" name="message" rows="5" maxlength="2000" required></textarea>
+      <p class="hp" aria-hidden="true"><label for="fW">Leave this empty</label><input id="fW" name="website" tabindex="-1" autocomplete="off"></p>
+      <button class="btn" id="fS">Write the email</button>
+      <p class="res" id="fR" role="status"></p><button class="btn line" type="button" id="fC" hidden>Copy the message</button>
+    </form>
     <ul>
-      <li><small>Email</small><a href="mailto:atikur.shafi@northsouth.edu">atikur.shafi@northsouth.edu</a><button data-copy="atikur.shafi@northsouth.edu">Copy</button></li>
-      <li><small>Phone</small><a href="tel:+8801635307612">+880 1635 307612</a><button data-copy="+8801635307612">Copy</button></li>
-      <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256" target="_blank" rel="noopener">Md. Atikur Rahman Shafi</a></li>
-      <li><small>GitHub</small><a href="https://github.com/atikurNSU" target="_blank" rel="noopener">atikurNSU</a></li>
+      <li><small>University email</small><a href="mailto:atikur.shafi@northsouth.edu">atikur.shafi@northsouth.edu</a><button type="button" data-copy="atikur.shafi@northsouth.edu">Copy</button></li>
+      <li><small>Personal email</small><a href="mailto:atikurshafi@gmail.com">atikurshafi@gmail.com</a><button type="button" data-copy="atikurshafi@gmail.com">Copy</button></li>
+      <li><small>Phone</small><a href="tel:+8801635307612">+880 1635 307612</a><button type="button" data-copy="+8801635307612">Copy</button></li>
+      <li><small>Location</small><span>Dhaka, Bangladesh</span></li>
     </ul>
+    </div>
+    <ul class="prof" id="prof"></ul>
+    <span class="todo">To add: LeetCode and Kaggle links, in js/content.js</span>
   </div>
-  <footer class="wrap"><span>Md. Atikur Rahman Shafi, Dhaka, Bangladesh</span><button id="bgGo" type="button">Stop the moving code</button><a href="#top">Back to top</a></footer>
+  <footer class="wrap"><span>Md. Atikur Rahman Shafi, Dhaka, Bangladesh</span><button id="bgGo" type="button">Pause the animations</button><a href="#top">Back to top</a></footer>
 </section>
 </main>
 
 <div class="stage" id="stage" role="dialog" aria-modal="true" aria-labelledby="stageT" hidden><div><b id="stageT"></b><button class="btn" id="quit">Close</button></div></div>
+<script src="js/frames.js"></script>
 <script src="script.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/portfolio.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),ids=['fN','fE','fM'];addEventListener('input',e=>{if(ids.includes(e.target.id))h?.snapshot(()=>ids.map(i=>$(i).value))},true);h?.ready?.(d=>{if(Array.isArray(d))ids.forEach((i,k)=>{if(typeof d[k]=='string'&&!$(i).value)$(i).value=d[k]})})</script>
 </body>
 </html>
