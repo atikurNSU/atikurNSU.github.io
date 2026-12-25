@@ -1,8 +1,8 @@
 # Portfolio of Md. Atikur Rahman Shafi
 
-**Live site: [atikurnsu.github.io](https://atikurnsu.github.io)**
+**Live site: [atikur-shafi.vercel.app](https://atikur-shafi.vercel.app)**
 
-[![First screen of the portfolio, with a photo of Shafi, a short introduction and links to the work and games](img/preview.webp)](https://atikurnsu.github.io)
+[![First screen of the portfolio, with a photo of Shafi, a short introduction and links to the work and games](img/preview.webp)](https://atikur-shafi.vercel.app)
 
 I study computer science and engineering at North South University in Dhaka, and I am open to internships and junior roles. This site shows my projects, research, games and work with the NSU ACM Student Chapter.
 
@@ -19,7 +19,7 @@ I study computer science and engineering at North South University in Dhaka, and
 
 ## Built with
 
-Plain HTML, CSS and JavaScript, with no framework and no build step. The demos use [sql.js](https://github.com/sql-js/sql.js). The 3D scenes and the cricket game use [Three.js](https://threejs.org). The game also uses [MediaPipe](https://github.com/google-ai-edge/mediapipe). GitHub Pages hosts the site.
+Plain HTML, CSS and JavaScript, with no framework and no build step. The demos use [sql.js](https://github.com/sql-js/sql.js). The 3D scenes and the cricket game use [Three.js](https://threejs.org). The game also uses [MediaPipe](https://github.com/google-ai-edge/mediapipe). Vercel hosts the site, with a copy on [GitHub Pages](https://atikurnsu.github.io).
 
 ## Run it locally
 
