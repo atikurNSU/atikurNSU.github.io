@@ -89,7 +89,7 @@
     /* the lid lies flat over the keys when closed; hinge.rotation.x opens it */
     const lidH = SH + .24, lid = new T.Mesh(slab(T, BW, lidH, .06, .13, .02), metal); lid.position.set(0, .012, lidH / 2 - .02); hinge.add(lid);
     const bezel = new T.Mesh(new T.PlaneGeometry(BW - .05, lidH - .05), new T.MeshStandardMaterial({ color: '#05070c', roughness: .3, metalness: .2, side: T.DoubleSide })); bezel.rotation.x = Math.PI / 2; bezel.position.set(0, .008, lidH / 2 - .02); hinge.add(bezel);
-    const mark = new T.Mesh(new T.PlaneGeometry(.9, .45), new T.MeshStandardMaterial({ map: label(T, 512, 256, g => { g.font = '230px Allura,cursive'; g.fillStyle = '#e8c679'; g.textAlign = 'center'; g.fillText('Shafi', 256, 180); }), transparent: true, metalness: .6, roughness: .3 })); mark.rotation.x = -Math.PI / 2; mark.position.set(0, .075, lidH / 2); hinge.add(mark);
+    const mark = new T.Mesh(new T.PlaneGeometry(.9, .45), new T.MeshStandardMaterial({ map: label(T, 512, 256, g => { g.font = '165px Marcellus,Georgia,serif'; g.fillStyle = '#e8c679'; g.textAlign = 'center'; g.fillText('Shafi', 256, 180); }), transparent: true, metalness: .6, roughness: .3 })); mark.rotation.x = -Math.PI / 2; mark.position.set(0, .075, lidH / 2); hinge.add(mark);
     const trim = new T.Mesh(new T.CylinderGeometry(.035, .035, BW * .6, 16), gold); trim.rotation.z = Math.PI / 2; hinge.add(trim);
     const cy = lidH / 2 - .02, corners = [[-SW / 2, cy + SH / 2], [SW / 2, cy + SH / 2], [SW / 2, cy - SH / 2], [-SW / 2, cy - SH / 2]].map(([x, z]) => new T.Vector3(x, .004, z));
     scene.add(lap);
@@ -229,7 +229,7 @@
     const scene = new T.Scene(), camera = new T.PerspectiveCamera(28, 1, .1, 100), g = new T.Group(); lights(T, scene); scene.add(g);
     const gold = new T.MeshStandardMaterial({ color: '#d9b25f', metalness: 1, roughness: .28 }), put = (geo, m, x, y, z) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); g.add(o); return o; };
     put(slab(T, 6, 6, .14, .3, .03), new T.MeshStandardMaterial({ color: '#0d1830', metalness: .5, roughness: .5 }), 0, -.16, 0);
-    const chip = put(slab(T, 2, 2, .3, .1, .04), new T.MeshStandardMaterial({ color: '#1b2336', metalness: .8, roughness: .3 }), 0, .05, 0); const top = new T.Mesh(new T.PlaneGeometry(1.5, .8), new T.MeshBasicMaterial({ transparent: true, map: label(T, 512, 256, c => { c.font = '210px Allura,cursive'; c.fillStyle = '#e8c679'; c.textAlign = 'center'; c.fillText('Shafi', 256, 175); }) })); top.rotation.x = -Math.PI / 2; top.position.y = .305; chip.add(top);
+    const chip = put(slab(T, 2, 2, .3, .1, .04), new T.MeshStandardMaterial({ color: '#1b2336', metalness: .8, roughness: .3 }), 0, .05, 0); const top = new T.Mesh(new T.PlaneGeometry(1.5, .8), new T.MeshBasicMaterial({ transparent: true, map: label(T, 512, 256, c => { c.font = '150px Marcellus,Georgia,serif'; c.fillStyle = '#e8c679'; c.textAlign = 'center'; c.fillText('Shafi', 256, 175); }) })); top.rotation.x = -Math.PI / 2; top.position.y = .305; chip.add(top);
     const runs = [], pin = new T.BoxGeometry(.09, .07, .32);
     for (let s = 0; s < 4; s++) for (let i = 0; i < 7; i++) {
       const o = (i - 3) * .27, turn = Math.sign(o) * (Math.abs(i - 3) * .28), a = s * Math.PI / 2, rot = (x, z) => new T.Vector3(x * Math.cos(a) + z * Math.sin(a), .02, -x * Math.sin(a) + z * Math.cos(a));

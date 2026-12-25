@@ -9,7 +9,7 @@
   addEventListener('keydown', e => { if (e.key == 'Escape' && nav.classList.contains('open')) { shut(); menu.focus(); } });
   document.addEventListener('pointerdown', e => { if (!e.target.closest('#top')) shut(); });
   const links = new Map([...nav.querySelectorAll('a')].map(a => [a.hash.slice(1), a]));
-  const spy = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) links.forEach((a, k) => k == (e.target.id || 'education') ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
+  const spy = new IntersectionObserver(l => l.forEach(e => { if (e.isIntersecting) links.forEach((a, k) => k == (e.target.id || (e.target.className == 'edu' ? 'education' : '')) ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }), { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main>section').forEach(s => spy.observe(s)); /* education sits inside About */ spy.observe(document.querySelector('.edu'));
 
   /* laptop screen */

@@ -1,4 +1,4 @@
-:root{color-scheme:dark;--night:#0b0a08;--blue:#b98d42;--ice:#ecdcb8;--cy:#e2c179;--ink:#1a150d;--pale:#ece4d3;--line:rgba(226,193,121,.34);--d:Allura,"Snell Roundhand","Segoe Script",cursive;--b:Courgette,"Segoe Print",Georgia,cursive;--s:Jost,"Helvetica Neue",Arial,sans-serif}
+:root{color-scheme:dark;--night:#0b0a08;--blue:#b98d42;--ice:#ecdcb8;--cy:#e2c179;--ink:#1a150d;--pale:#ece4d3;--line:rgba(226,193,121,.34);--d:Marcellus,"Palatino Linotype",Palatino,Georgia,serif;--b:Jost,"Helvetica Neue",Arial,sans-serif;--s:Jost,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--night);color:#f5eedf;font:17.5px/1.6 var(--b);overflow-x:clip}
@@ -50,7 +50,7 @@ nav a{text-decoration:none;padding:12px 9px;font-weight:600;font-size:16px}nav a
 .does h2{background:none;width:max-content;margin:0 auto 10px;padding:3px 12px;font-size:20px;line-height:1.3;color:#8a6420}
 .does li{background:linear-gradient(90deg,#dcc083,#efe3c6);margin-top:7px;padding:6px 10px;text-align:center;font-weight:600;line-height:1.3}
 .intro{position:absolute;top:28%;left:calc(50% + min(15vw,23svh));width:min(31vw,430px);animation:right .9s .7s cubic-bezier(.2,.8,.2,1) both}
-.hi{font:400 clamp(44px,4vw,62px)/.8 Allura,cursive}
+.hi{font:400 clamp(44px,4vw,62px)/.8 Marcellus,serif}
 .name{font-weight:800;font-size:clamp(27px,3vw,44px);line-height:1.02;letter-spacing:-.02em;margin:6px 0 14px;text-shadow:0 2px 14px rgba(11,10,8,.7)}
 .intro .glass{padding:18px 20px;background:rgba(20,15,8,.66)}
 
@@ -208,7 +208,7 @@ h2,h3,h4,.brand,.name,dt,.score output,.big,.mid b,.climb b,.years b{font-variat
 @media(max-width:560px){.role{font-size:3.1vw;letter-spacing:.07em}.brand{letter-spacing:.02em;font-size:20px}.name{font-size:8.2vw}}
 @media(min-width:901px){.intro{top:auto;bottom:34px}.name{font-size:clamp(24px,2.45vw,38px);white-space:nowrap;margin:4px 0 8px}.hi{font-size:clamp(34px,3vw,46px)}.facts{top:auto;bottom:246px;padding:8px 20px 10px}.does{top:auto;bottom:34px;padding:12px 20px 16px}.facts .big b{font-size:clamp(48px,4.6vw,68px)}}
 
-/* script lettering: Allura for headings, Courgette for reading text, Jost where every character has to be checked */
+/* one weight for headings; sizes for the current fonts are at the end of upgrade.css */
 h2,h3,h4,.brand,.name,.climb h4,.word,.climb>li+li h4,.film h4,.ahead h3{text-transform:none!important;font-weight:400!important;letter-spacing:0!important}
 section>.wrap>h2{font-size:clamp(62px,8.6vw,122px);line-height:1}.brand{font-size:36px!important}
 .name{font-size:clamp(38px,3.7vw,58px)!important;line-height:1!important}.hi{font-size:clamp(30px,2.6vw,40px)!important;line-height:1!important}.does h2{font-size:36px;line-height:1.1}
