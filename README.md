@@ -45,4 +45,4 @@ This repo has no open license, because it holds personal photos, my story and pi
 
 ## Contact
 
-[atikurshafi@northsouth.edu](mailto:atikurshafi@northsouth.edu) · [LinkedIn](https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256/) · [GitHub](https://github.com/atikurNSU)
+[atikur.shafi@northsouth.edu](mailto:atikur.shafi@northsouth.edu) · [LinkedIn](https://www.linkedin.com/in/md-atikur-rahman-shafi-0b7aaa256/) · [GitHub](https://github.com/atikurNSU)
