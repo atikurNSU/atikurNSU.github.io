@@ -40,6 +40,7 @@ Then open http://localhost:8000. Any static file server works. Opening `index.ht
 | `js/` | The 3D scenes, menu, resume viewer and contact form |
 | `resume/` | The resume as a PDF and a picture |
 | `demos/` | The ten app demos |
+| `nsu-life/` | [NSU LIFE](https://atikurnsu.github.io/nsu-life/), my 3D campus life game, and its [trailer](https://atikurnsu.github.io/nsu-life/trailer.html) |
 | `cricket/` | The cricket game, also in [its own repo](https://github.com/atikurNSU/ghorer-math-cricket) |
 | `img/`, `video/` | Pictures and the UniLens story |
 
