@@ -14,7 +14,7 @@ I study computer science and engineering at North South University in Dhaka, and
 - **Five live projects**, linked with their code
 - **My resume**, to read or download
 - **Ten app demos** that open on the page, each with its own SQLite database running in the browser
-- **[NSU LIFE](https://atikurnsu.github.io/nsu-life/)**, a 3D game about a whole university life, with its trailer, in its own folder
+- **[NSU LIFE](https://atikur-shafi.vercel.app/nsu-life/)**, a 3D game about a whole university life, with its trailer, in its own folder
 - **Ghorer Math**, a 3D cricket game played with a webcam and a stick, or with touch, mouse or keyboard
 - **Three quick games:** Snake, a code typing test and a memory match
 
@@ -41,7 +41,7 @@ Then open http://localhost:8000. Any static file server works. Opening `index.ht
 | `js/` | The 3D scenes, menu, resume viewer and contact form |
 | `resume/` | The resume as a PDF and a picture |
 | `demos/` | The ten app demos |
-| `nsu-life/` | [NSU LIFE](https://atikurnsu.github.io/nsu-life/), my 3D campus life game, and its [trailer](https://atikurnsu.github.io/nsu-life/trailer.html) |
+| `nsu-life/` | [NSU LIFE](https://atikur-shafi.vercel.app/nsu-life/), my 3D campus life game, and its [trailer](https://atikur-shafi.vercel.app/nsu-life/trailer.html) |
 | `cricket/` | The cricket game, also in [its own repo](https://github.com/atikurNSU/ghorer-math-cricket) |
 | `img/`, `video/` | Pictures and the UniLens story |
 
