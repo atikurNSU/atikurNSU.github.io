@@ -14,6 +14,7 @@ I study computer science and engineering at North South University in Dhaka, and
 - **Five live projects**, linked with their code
 - **My resume**, to read or download
 - **Ten app demos** that open on the page, each with its own SQLite database running in the browser
+- **[NSU LIFE](https://atikurnsu.github.io/nsu-life/)**, a 3D game about a whole university life, with its trailer, in its own folder
 - **Ghorer Math**, a 3D cricket game played with a webcam and a stick, or with touch, mouse or keyboard
 - **Three quick games:** Snake, a code typing test and a memory match
 
